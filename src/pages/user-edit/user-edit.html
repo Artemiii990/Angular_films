@@ -1,0 +1,68 @@
+@let uId = userId();
+@if(uId || uId === 0) {
+  <a routerLink="/user/edit/{{uId-1}}" matButton>previous</a>
+  <a routerLink="/user/edit/{{uId+1}}" matButton>next</a>
+}
+<form [formGroup]="userModel" (submit)="onSubmit($event)">
+<mat-card class="login-card" appearance="outlined">
+  <mat-card-header>
+    <mat-card-title>{{title()}}</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <mat-form-field>
+      <mat-label>User name</mat-label>
+      <input matInput formControlName="login">
+      <mat-hint>Insert user name</mat-hint>
+      <mat-error>
+        @if(login.errors && login.errors['required']) {
+          User name is required
+        }
+        @if(login.errors && login.errors['serverConflict']) {
+          {{login.errors['serverConflict']}}
+        }
+      </mat-error>
+    </mat-form-field>
+    <mat-form-field>
+      <mat-label>E-mail</mat-label>
+      <input matInput formControlName="email">
+      <mat-hint>Insert e-mail address</mat-hint>
+      <mat-error>
+        @if(email.errors) {
+          @if(email.errors['email'] || email.errors['pattern']){
+            E-mail is in wrong form
+          }
+          @if(email.errors['serverConflict']) {
+             {{email.errors['serverConflict']}}
+          }
+        }
+      </mat-error>
+    </mat-form-field>
+    <mat-form-field>
+      <mat-label>Password</mat-label>
+      <input matInput [type]="hide() ? 'password' : 'text'" formControlName="password">
+      <button
+        type="button"
+        matIconButton
+        matSuffix
+        (click)="clickEvent($event)"
+        [attr.aria-label]="'Hide password'"
+        [attr.aria-pressed]="hide()"
+      >
+        <mat-icon>{{hide() ? 'visibility_off' : 'visibility'}}</mat-icon>
+      </button>
+      <mat-error>
+      </mat-error>
+    </mat-form-field>
+    <mat-slide-toggle formControlName="active">User is active</mat-slide-toggle>
+    <p>User is member of groups:</p>
+    <div formArrayName="groups">
+      @for(group of allGroups(); track group.id; let index = $index) {
+        <mat-checkbox [formControlName]="index">{{group.name}}</mat-checkbox>
+      }
+    </div>
+  </mat-card-content>
+  <mat-card-actions>
+    <button matButton class="login_btn" [disabled]="userModel.invalid">Save user</button>
+  </mat-card-actions>
+</mat-card>
+</form>

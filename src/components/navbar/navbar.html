@@ -1,0 +1,18 @@
+<mat-toolbar>
+  <span>Films project</span>
+  <a routerLink="/users" matButton routerLinkActive="active"><mat-icon>group</mat-icon> Users</a>
+  <a routerLink="/groups" matButton routerLinkActive="active"><mat-icon>diversity_3</mat-icon> Groups</a>
+  <a routerLink="/films" matButton routerLinkActive="active"><mat-icon>theaters</mat-icon> Films</a>
+  <a routerLink="/chat" matButton routerLinkActive="active"><mat-icon>chat</mat-icon> Chat</a>
+  <a routerLink="/films-edit" matButton routerLinkActive="active">
+    <mat-icon>add</mat-icon> Add Film
+  </a>
+  <span class="spacer"></span>
+  @if(loggedUser()) {
+    <span class="username">{{loggedUser()}}</span>
+    <button matButton (click)="logout()"><mat-icon>logout</mat-icon> Logout</button>
+  } @else {
+    <a routerLink="/register" matButton  routerLinkActive="active"><mat-icon>person_add</mat-icon> Sign up</a>
+    <a routerLink="/login" matButton  routerLinkActive="active"><mat-icon>login</mat-icon> Login</a>
+  }
+</mat-toolbar>

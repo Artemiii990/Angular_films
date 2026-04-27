@@ -1,0 +1,137 @@
+<mat-card>
+
+  <h2>Film</h2>
+
+  <!-- Nazov -->
+  <mat-form-field appearance="outline">
+    <mat-label>Nazov</mat-label>
+    <input matInput
+           [value]="model().nazov || ''"
+           (input)="update('nazov',$any($event.target).value)">
+  </mat-form-field>
+
+  @if(errors().nazov) {
+    <div class="error">{{errors().nazov}}</div>
+  }
+
+  <!-- Slovensky -->
+  <mat-form-field appearance="outline">
+    <mat-label>Slovensky nazov</mat-label>
+    <input matInput
+           [value]="model().slovenskyNazov || ''"
+           (input)="update('slovenskyNazov',$any($event.target).value)">
+  </mat-form-field>
+
+  <!-- Rok -->
+  <mat-form-field appearance="outline">
+    <mat-label>Rok</mat-label>
+    <input matInput type="number"
+           [value]="model().rok"
+           (input)="update('rok',+$any($event.target).value)">
+  </mat-form-field>
+
+  @if(errors().rok) {
+    <div class="error">{{errors().rok}}</div>
+  }
+
+  <!-- IMDB -->
+  <mat-form-field appearance="outline">
+    <mat-label>IMDB ID</mat-label>
+    <input matInput
+           [value]="model().imdbID || ''"
+           (input)="update('imdbID',$any($event.target).value)">
+  </mat-form-field>
+
+  @if(errors().imdbID) {
+    <div class="error">{{errors().imdbID}}</div>
+  }
+
+  <!-- AFI -->
+  <h3>AFI Rankings</h3>
+
+  <mat-form-field appearance="outline">
+    <mat-label>AFI 1998</mat-label>
+    <input matInput type="number"
+           [value]="model().afi1998 || ''"
+           (input)="update('afi1998',$any($event.target).value)">
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>AFI 2007</mat-label>
+    <input matInput type="number"
+           [value]="model().afi2007 || ''"
+           (input)="update('afi2007',$any($event.target).value)">
+  </mat-form-field>
+
+  <!-- Directors -->
+  <h3>Directors</h3>
+
+  <mat-form-field appearance="outline">
+    <mat-label>New director</mat-label>
+    <input matInput
+           [value]="newDirector() || ''"
+           (input)="newDirector.set($any($event.target).value)">
+  </mat-form-field>
+
+  <button mat-raised-button color="accent" (click)="addDirector()">
+    Add
+  </button>
+
+  @for(d of model().directors; track $index) {
+    <div>
+      {{d}}
+      <button mat-button color="warn" (click)="removeDirector($index)">X</button>
+    </div>
+  }
+
+  <!-- Characters -->
+  <h3>Characters</h3>
+
+  <mat-form-field appearance="outline">
+    <mat-label>New character</mat-label>
+    <input matInput
+           [value]="newCharacter() || ''"
+           (input)="newCharacter.set($any($event.target).value)">
+  </mat-form-field>
+
+  <button mat-raised-button color="accent" (click)="addCharacter()">
+    Add
+  </button>
+
+  @for(c of model().characters; track $index) {
+    <mat-card style="margin:10px 0; padding:10px;">
+
+      <mat-form-field>
+        <input matInput
+               [value]="c.postava"
+               (input)="updateCharacter($index,'postava',$any($event.target).value)"
+               placeholder="Postava">
+      </mat-form-field>
+
+      <mat-form-field>
+        <input matInput
+               [value]="c.herec.krstneMeno"
+               (input)="updateCharacter($index,'krstneMeno',$any($event.target).value)"
+               placeholder="Krstné meno">
+      </mat-form-field>
+
+      <mat-form-field>
+        <input matInput
+               [value]="c.herec.priezvisko"
+               (input)="updateCharacter($index,'priezvisko',$any($event.target).value)"
+               placeholder="Priezvisko">
+      </mat-form-field>
+
+      <button mat-button color="warn" (click)="removeCharacter($index)">X</button>
+
+    </mat-card>
+  }
+
+  <!-- Save -->
+  <div style="margin-top: 20px;">
+    <button mat-raised-button color="primary" (click)="save()">
+      SAVE
+    </button>
+  </div>
+
+</mat-card>
