@@ -26,13 +26,12 @@ export class FilmEdit implements OnInit {
     imdbID: '',
     afi1998: '',
     afi2007: '',
-    directors: [] as string[],
+    directors: [] as Person[],
     characters: [] as Postava[]
   });
 
   filmForm = form(this.model);
 
-  newDirector = signal('');
   newCharacter = signal('');
 
   filmId?: number;
@@ -64,11 +63,14 @@ export class FilmEdit implements OnInit {
             afi1998: film.poradieVRebricku?.["AFI 1998"] || '',
             afi2007: film.poradieVRebricku?.["AFI 2007"] || '',
 
-            directors: (film.reziser || [])
-              .map((r: any) =>
-                `${r?.krstneMeno || ''} ${r?.priezvisko || ''}`.trim()
+            directors: (film.reziser || []).map((r: any) =>
+              new Person(
+                r?.id || 0,
+                r?.krstneMeno || '',
+                r?.stredneMeno || '',
+                r?.priezvisko || ''
               )
-              .filter((d: string) => d !== ''),
+            ),
 
             characters: (film.postava || []).map((p: any) =>
               new Postava(
@@ -94,6 +96,19 @@ export class FilmEdit implements OnInit {
     this.model.update(f => ({ ...f, [field]: value }));
   }
 
+  updateDirector(i: number, field: string, value: string) {
+    this.model.update(f => {
+      const updated = [...f.directors];
+
+      updated[i] = {
+        ...updated[i],
+        [field]: value
+      };
+
+      return { ...f, directors: updated };
+    });
+  }
+
   updateCharacter(i: number, field: string, value: string) {
     this.model.update(f => {
       const updated = [...f.characters];
@@ -112,15 +127,13 @@ export class FilmEdit implements OnInit {
   }
 
   addDirector() {
-    const val = this.newDirector().trim();
-    if (!val) return;
-
     this.model.update(f => ({
       ...f,
-      directors: [...f.directors, val]
+      directors: [
+        ...f.directors,
+        new Person(0, '', '', '')
+      ]
     }));
-
-    this.newDirector.set('');
   }
 
   removeDirector(i: number) {
@@ -171,16 +184,15 @@ export class FilmEdit implements OnInit {
         ...(f.afi2007 ? { "AFI 2007": Number(f.afi2007) } : {})
       },
 
-      reziser: f.directors
-        .filter(d => d.trim() !== '')
-        .map(d => {
-          const parts = d.trim().split(' ');
-          return {
-            krstneMeno: parts[0] || '',
-            priezvisko: parts.slice(1).join(' ')
-          };
-        }),
+      // directors
+      reziser: f.directors.map(d => ({
+        id: d.id || 0,
+        krstneMeno: d.krstneMeno || '',
+        stredneMeno: d.stredneMeno || '',
+        priezvisko: d.priezvisko || ''
+      })),
 
+      // characters
       postava: f.characters.map(c => ({
         postava: c.postava,
         dolezitost: c.dolezitost,

@@ -63,25 +63,32 @@
            (input)="update('afi2007',$any($event.target).value)">
   </mat-form-field>
 
-  <!-- Directors -->
   <h3>Directors</h3>
 
-  <mat-form-field appearance="outline">
-    <mat-label>New director</mat-label>
-    <input matInput
-           [value]="newDirector() || ''"
-           (input)="newDirector.set($any($event.target).value)">
-  </mat-form-field>
-
   <button mat-raised-button color="accent" (click)="addDirector()">
-    Add
+    Add Director
   </button>
 
   @for(d of model().directors; track $index) {
-    <div>
-      {{d}}
+    <mat-card style="margin:10px 0; padding:10px;">
+
+      <mat-form-field>
+        <input matInput
+               [value]="d.krstneMeno"
+               (input)="updateDirector($index,'krstneMeno',$any($event.target).value)"
+               placeholder="Krstné meno">
+      </mat-form-field>
+
+      <mat-form-field>
+        <input matInput
+               [value]="d.priezvisko"
+               (input)="updateDirector($index,'priezvisko',$any($event.target).value)"
+               placeholder="Priezvisko">
+      </mat-form-field>
+
       <button mat-button color="warn" (click)="removeDirector($index)">X</button>
-    </div>
+
+    </mat-card>
   }
 
   <!-- Characters -->
