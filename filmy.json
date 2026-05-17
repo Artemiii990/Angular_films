@@ -1,63 +1,133 @@
 [ {
-  "id" : 125,
-  "nazov" : "Kumarov",
-  "slovenskyNazov" : "KumarovINAV",
-  "rok" : 2016,
-  "imdbID" : "tt43643",
+  "id" : 127,
+  "nazov" : "Kramar",
+  "slovenskyNazov" : "Kramar",
+  "rok" : 2015,
+  "imdbID" : "tt6436",
   "reziser" : [ {
     "id" : 0,
-    "krstneMeno" : "Dumaev",
+    "krstneMeno" : "Armen",
     "stredneMeno" : "",
-    "priezvisko" : "Limar"
+    "priezvisko" : "Karmanov"
   } ],
   "postava" : [ {
-    "postava" : "Krastnry",
+    "postava" : "Lipov",
     "dolezitost" : "vedľajšia postava",
     "herec" : {
       "id" : 1,
-      "krstneMeno" : "Samil",
+      "krstneMeno" : "Samuel",
       "stredneMeno" : "",
-      "priezvisko" : "Licho"
+      "priezvisko" : "Raminov"
     }
   } ],
   "poradieVRebricku" : {
-    "AFI 1998" : 48,
-    "AFI 2007" : 98
+    "AFI 1998" : 17,
+    "AFI 2007" : 12
   }
 }, {
-  "id" : 124,
-  "nazov" : "Kramer",
-  "slovenskyNazov" : "Kramer",
-  "rok" : 2020,
-  "imdbID" : "tt363463",
+  "id" : 126,
+  "nazov" : "Kuvai",
+  "slovenskyNazov" : "Kuvai",
+  "rok" : 2015,
+  "imdbID" : "tt3636",
   "reziser" : [ {
     "id" : 0,
-    "krstneMeno" : "Anton",
+    "krstneMeno" : "Lemon",
     "stredneMeno" : "",
-    "priezvisko" : "LebentropIK"
+    "priezvisko" : "Abramov"
   } ],
   "postava" : [ {
-    "postava" : "Kamicatze",
+    "postava" : "SAIKA",
+    "dolezitost" : "vedľajšia postava",
+    "herec" : {
+      "id" : 1,
+      "krstneMeno" : "Duvai",
+      "stredneMeno" : "",
+      "priezvisko" : "Lamiko"
+    }
+  }, {
+    "postava" : "Ramzesik",
+    "dolezitost" : "vedľajšia postava",
+    "herec" : {
+      "id" : 1,
+      "krstneMeno" : "Rubbintos",
+      "stredneMeno" : "",
+      "priezvisko" : "Kabon"
+    }
+  } ],
+  "poradieVRebricku" : {
+    "AFI 1998" : 14,
+    "AFI 2007" : 17
+  }
+}, {
+  "id" : 125,
+  "nazov" : "Turino",
+  "slovenskyNazov" : "Turino",
+  "rok" : 2015,
+  "imdbID" : "tt436364767",
+  "reziser" : [ {
+    "id" : 0,
+    "krstneMeno" : "Tumanik",
+    "stredneMeno" : "",
+    "priezvisko" : "Burionik"
+  } ],
+  "postava" : [ {
+    "postava" : "Datan",
     "dolezitost" : "vedľajšia postava",
     "herec" : {
       "id" : 1,
       "krstneMeno" : "Ivan",
       "stredneMeno" : "",
-      "priezvisko" : "Lemonov"
+      "priezvisko" : "Nurinoou"
     }
   }, {
-    "postava" : "Kamarenko",
+    "postava" : "Cimano",
     "dolezitost" : "vedľajšia postava",
     "herec" : {
       "id" : 1,
-      "krstneMeno" : "Ivanko",
+      "krstneMeno" : "Bavar",
       "stredneMeno" : "",
-      "priezvisko" : "Rubeznov"
+      "priezvisko" : "Rumanov"
     }
   } ],
   "poradieVRebricku" : {
-    "AFI 1998" : 65,
-    "AFI 2007" : 98
+    "AFI 1998" : 74,
+    "AFI 2007" : 15
+  }
+}, {
+  "id" : 124,
+  "nazov" : "Kimano",
+  "slovenskyNazov" : "Kimanik",
+  "rok" : 1995,
+  "imdbID" : "tt53663",
+  "reziser" : [ {
+    "id" : 0,
+    "krstneMeno" : "Burivar",
+    "stredneMeno" : "",
+    "priezvisko" : "Murikov"
+  } ],
+  "postava" : [ {
+    "postava" : "The Almaz",
+    "dolezitost" : "vedľajšia postava",
+    "herec" : {
+      "id" : 1,
+      "krstneMeno" : "Ivan ",
+      "stredneMeno" : "",
+      "priezvisko" : "LukirovchikO"
+    }
+  }, {
+    "postava" : "Duimandoik",
+    "dolezitost" : "vedľajšia postava",
+    "herec" : {
+      "id" : 1,
+      "krstneMeno" : "Lapik",
+      "stredneMeno" : "",
+      "priezvisko" : "Urvanov"
+    }
+  } ],
+  "poradieVRebricku" : {
+    "AFI 1998" : 59,
+    "AFI 2007" : 100
   }
 }, {
   "id" : 123,
@@ -68,7 +138,7 @@
   "reziser" : [ {
     "id" : 19,
     "krstneMeno" : "Michael",
-    "stredneMeno" : null,
+    "stredneMeno" : "",
     "priezvisko" : "Curtiz"
   } ],
   "postava" : [ {
@@ -76,18 +146,9 @@
     "dolezitost" : "hlavná postava",
     "herec" : {
       "id" : 513,
-      "krstneMeno" : "James",
-      "stredneMeno" : null,
-      "priezvisko" : "Cagney"
-    }
-  }, {
-    "postava" : "Albee",
-    "dolezitost" : "vedľajšia postava",
-    "herec" : {
-      "id" : 3136,
-      "krstneMeno" : "Minor",
-      "stredneMeno" : null,
-      "priezvisko" : "Watson"
+      "krstneMeno" : "Jamesik",
+      "stredneMeno" : "",
+      "priezvisko" : "Cagneyk"
     }
   }, {
     "postava" : "Dietz",
@@ -95,7 +156,7 @@
     "herec" : {
       "id" : 2967,
       "krstneMeno" : "George",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Tobias"
     }
   }, {
@@ -104,7 +165,7 @@
     "herec" : {
       "id" : 1102,
       "krstneMeno" : "Eddie (Jr.)",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Foy"
     }
   }, {
@@ -113,7 +174,7 @@
     "herec" : {
       "id" : 249,
       "krstneMeno" : "George",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Barbier"
     }
   }, {
@@ -122,7 +183,7 @@
     "herec" : {
       "id" : 1954,
       "krstneMeno" : "Irene",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Manning"
     }
   }, {
@@ -131,7 +192,7 @@
     "herec" : {
       "id" : 741,
       "krstneMeno" : "Douglas",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Croft"
     }
   }, {
@@ -140,7 +201,7 @@
     "herec" : {
       "id" : 649,
       "krstneMeno" : "Chester",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Clute"
     }
   }, {
@@ -149,7 +210,7 @@
     "herec" : {
       "id" : 1521,
       "krstneMeno" : "Walter",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Huston"
     }
   }, {
@@ -158,7 +219,7 @@
     "herec" : {
       "id" : 514,
       "krstneMeno" : "Jeanne",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Cagney"
     }
   }, {
@@ -167,7 +228,7 @@
     "herec" : {
       "id" : 2349,
       "krstneMeno" : "Patsy",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Parsons"
     }
   }, {
@@ -176,7 +237,7 @@
     "herec" : {
       "id" : 2213,
       "krstneMeno" : "Odette",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Myrtil"
     }
   }, {
@@ -185,7 +246,7 @@
     "herec" : {
       "id" : 1822,
       "krstneMeno" : "Joan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Leslie"
     }
   }, {
@@ -194,7 +255,7 @@
     "herec" : {
       "id" : 832,
       "krstneMeno" : "Rosemary",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "DeCamp"
     }
   }, {
@@ -203,7 +264,7 @@
     "herec" : {
       "id" : 3194,
       "krstneMeno" : "Richard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Whorf"
     }
   }, {
@@ -221,7 +282,7 @@
     "herec" : {
       "id" : 1767,
       "krstneMeno" : "Frances",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Langford"
     }
   }, {
@@ -230,7 +291,7 @@
     "herec" : {
       "id" : 3300,
       "krstneMeno" : "Jack",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Young"
     }
   }, {
@@ -239,13 +300,13 @@
     "herec" : {
       "id" : 580,
       "krstneMeno" : "Walter",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Catlett"
     }
   } ],
   "poradieVRebricku" : {
-    "AFI 2007" : 98,
-    "AFI 1998" : 100
+    "AFI 1998" : 101,
+    "AFI 2007" : 54
   }
 }, {
   "id" : 122,
@@ -391,8 +452,8 @@
   }
 }, {
   "id" : 121,
-  "nazov" : "Who's Afraid of Virginia Woolf?",
-  "slovenskyNazov" : "Kto sa nebojí Virginie Woolfovej?",
+  "nazov" : "Who's Afraid of Virginia Woolf125?",
+  "slovenskyNazov" : "Kto sa bojí Virginie Woolfovej?",
   "rok" : 1966,
   "imdbID" : "tt0061184",
   "reziser" : [ {
@@ -402,11 +463,11 @@
     "priezvisko" : "Nichols"
   } ],
   "postava" : [ {
-    "postava" : "George",
+    "postava" : "Georgiy",
     "dolezitost" : "hlavná postava",
     "herec" : {
       "id" : 497,
-      "krstneMeno" : "Richard",
+      "krstneMeno" : "Richardov",
       "stredneMeno" : "",
       "priezvisko" : "Burton"
     }
@@ -439,7 +500,7 @@
     }
   } ],
   "poradieVRebricku" : {
-    "AFI 2007" : 67
+    "AFI 2007" : 65
   }
 }, {
   "id" : 120,
@@ -1969,8 +2030,8 @@
   "reziser" : [ {
     "id" : 9,
     "krstneMeno" : "James",
-    "stredneMeno" : null,
-    "priezvisko" : "Cameron"
+    "stredneMeno" : "",
+    "priezvisko" : "CameronAVUS"
   } ],
   "postava" : [ {
     "postava" : "Jack Dawson",
@@ -1978,7 +2039,7 @@
     "herec" : {
       "id" : 876,
       "krstneMeno" : "Leonardo",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "DiCaprio"
     }
   }, {
@@ -1987,7 +2048,7 @@
     "herec" : {
       "id" : 3239,
       "krstneMeno" : "Kate",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Winslet"
     }
   }, {
@@ -1996,7 +2057,7 @@
     "herec" : {
       "id" : 3087,
       "krstneMeno" : "John",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Walcutt"
     }
   }, {
@@ -2005,7 +2066,7 @@
     "herec" : {
       "id" : 1556,
       "krstneMeno" : "Emmett",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "James"
     }
   }, {
@@ -2014,7 +2075,7 @@
     "herec" : {
       "id" : 3231,
       "krstneMeno" : "Garth",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Wilton"
     }
   }, {
@@ -2023,7 +2084,7 @@
     "herec" : {
       "id" : 2852,
       "krstneMeno" : "Ewan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Stewart"
     }
   }, {
@@ -2032,7 +2093,7 @@
     "herec" : {
       "id" : 2396,
       "krstneMeno" : "Jonny",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Phillips"
     }
   }, {
@@ -2041,7 +2102,7 @@
     "herec" : {
       "id" : 1669,
       "krstneMeno" : "Linda",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Kerns"
     }
   }, {
@@ -2050,7 +2111,7 @@
     "herec" : {
       "id" : 735,
       "krstneMeno" : "Simon",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Crane"
     }
   }, {
@@ -2059,7 +2120,7 @@
     "herec" : {
       "id" : 1075,
       "krstneMeno" : "Edward",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Fletcher"
     }
   }, {
@@ -2077,7 +2138,7 @@
     "herec" : {
       "id" : 990,
       "krstneMeno" : "Michael",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Ensign"
     }
   }, {
@@ -2086,7 +2147,7 @@
     "herec" : {
       "id" : 2933,
       "krstneMeno" : "Rocky",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Taylor"
     }
   }, {
@@ -2095,7 +2156,7 @@
     "herec" : {
       "id" : 1685,
       "krstneMeno" : "Jari",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Kinnunen"
     }
   }, {
@@ -2104,7 +2165,7 @@
     "herec" : {
       "id" : 568,
       "krstneMeno" : "Nicholas",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Cascone"
     }
   }, {
@@ -2113,7 +2174,7 @@
     "herec" : {
       "id" : 2363,
       "krstneMeno" : "Bill",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Paxton"
     }
   }, {
@@ -2122,7 +2183,7 @@
     "herec" : {
       "id" : 1524,
       "krstneMeno" : "Jonathan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hyde"
     }
   }, {
@@ -2131,7 +2192,7 @@
     "herec" : {
       "id" : 3308,
       "krstneMeno" : "Billy",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Zane"
     }
   }, {
@@ -2140,7 +2201,7 @@
     "herec" : {
       "id" : 3081,
       "krstneMeno" : "Alison",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Waddell"
     }
   }, {
@@ -2149,7 +2210,7 @@
     "herec" : {
       "id" : 3082,
       "krstneMeno" : "Amber",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Waddell"
     }
   }, {
@@ -2158,7 +2219,7 @@
     "herec" : {
       "id" : 1435,
       "krstneMeno" : "Bernard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hill"
     }
   }, {
@@ -2167,7 +2228,7 @@
     "herec" : {
       "id" : 2510,
       "krstneMeno" : "Jonny",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Rees"
     }
   }, {
@@ -2176,7 +2237,7 @@
     "herec" : {
       "id" : 195,
       "krstneMeno" : "Richard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Ashton"
     }
   }, {
@@ -2185,7 +2246,7 @@
     "herec" : {
       "id" : 3000,
       "krstneMeno" : "Liam",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Tuohy"
     }
   }, {
@@ -2194,7 +2255,7 @@
     "herec" : {
       "id" : 1090,
       "krstneMeno" : "Terry",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Forrestal"
     }
   }, {
@@ -2212,7 +2273,7 @@
     "herec" : {
       "id" : 1847,
       "krstneMeno" : "Van",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Ling"
     }
   }, {
@@ -2221,7 +2282,7 @@
     "herec" : {
       "id" : 1099,
       "krstneMeno" : "Bernard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Fox"
     }
   }, {
@@ -2230,7 +2291,7 @@
     "herec" : {
       "id" : 2318,
       "krstneMeno" : "Alexandrea",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Owens"
     }
   }, {
@@ -2239,7 +2300,7 @@
     "herec" : {
       "id" : 2590,
       "krstneMeno" : "Rochelle",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Rose"
     }
   }, {
@@ -2248,7 +2309,7 @@
     "herec" : {
       "id" : 743,
       "krstneMeno" : "David",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Cronnelly"
     }
   }, {
@@ -2257,7 +2318,7 @@
     "herec" : {
       "id" : 164,
       "krstneMeno" : "Kris",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Andersson"
     }
   }, {
@@ -2266,7 +2327,7 @@
     "herec" : {
       "id" : 276,
       "krstneMeno" : "Bobbie",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Bates"
     }
   }, {
@@ -2284,7 +2345,7 @@
     "herec" : {
       "id" : 1074,
       "krstneMeno" : "Anne",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Fletcher"
     }
   }, {
@@ -2302,7 +2363,7 @@
     "herec" : {
       "id" : 1429,
       "krstneMeno" : "Andie",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hicks"
     }
   }, {
@@ -2311,7 +2372,7 @@
     "herec" : {
       "id" : 1448,
       "krstneMeno" : "Scott",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hislop"
     }
   }, {
@@ -2320,7 +2381,7 @@
     "herec" : {
       "id" : 2027,
       "krstneMeno" : "Stan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Mazin"
     }
   }, {
@@ -2329,7 +2390,7 @@
     "herec" : {
       "id" : 2490,
       "krstneMeno" : "Lisa",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Ratzin"
     }
   }, {
@@ -2338,7 +2399,7 @@
     "herec" : {
       "id" : 2525,
       "krstneMeno" : "Julene",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Renee"
     }
   }, {
@@ -2347,7 +2408,7 @@
     "herec" : {
       "id" : 2231,
       "krstneMeno" : "Sean",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Nepita"
     }
   }, {
@@ -2356,7 +2417,7 @@
     "herec" : {
       "id" : 2263,
       "krstneMeno" : "Danny",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Nucci"
     }
   }, {
@@ -2365,7 +2426,7 @@
     "herec" : {
       "id" : 1757,
       "krstneMeno" : "James",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Lancaster"
     }
   }, {
@@ -2374,7 +2435,7 @@
     "herec" : {
       "id" : 1283,
       "krstneMeno" : "Ioan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Gruffudd"
     }
   }, {
@@ -2383,7 +2444,7 @@
     "herec" : {
       "id" : 162,
       "krstneMeno" : "Scott",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Anderson"
     }
   }, {
@@ -2392,7 +2453,7 @@
     "herec" : {
       "id" : 1653,
       "krstneMeno" : "Craig",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Kelly"
     }
   }, {
@@ -2410,7 +2471,7 @@
     "herec" : {
       "id" : 572,
       "krstneMeno" : "Marc",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Cass"
     }
   }, {
@@ -2419,7 +2480,7 @@
     "herec" : {
       "id" : 1406,
       "krstneMeno" : "Paul",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Herbert"
     }
   }, {
@@ -2428,7 +2489,7 @@
     "herec" : {
       "id" : 2914,
       "krstneMeno" : "Ferenc",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Szedlák"
     }
   }, {
@@ -2437,7 +2498,7 @@
     "herec" : {
       "id" : 2913,
       "krstneMeno" : "Béla",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Szedlák"
     }
   }, {
@@ -2446,7 +2507,7 @@
     "herec" : {
       "id" : 1186,
       "krstneMeno" : "Werner",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Giger"
     }
   }, {
@@ -2455,7 +2516,7 @@
     "herec" : {
       "id" : 1127,
       "krstneMeno" : "Thomas",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Füri"
     }
   }, {
@@ -2464,7 +2525,7 @@
     "herec" : {
       "id" : 1365,
       "krstneMeno" : "Lorenz",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hasler"
     }
   }, {
@@ -2473,7 +2534,7 @@
     "herec" : {
       "id" : 2492,
       "krstneMeno" : "Elsa",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Raven"
     }
   }, {
@@ -2491,7 +2552,7 @@
     "herec" : {
       "id" : 1761,
       "krstneMeno" : "Laramie",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Landis"
     }
   }, {
@@ -2500,7 +2561,7 @@
     "herec" : {
       "id" : 3103,
       "krstneMeno" : "Brian",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Walsh"
     }
   }, {
@@ -2509,7 +2570,7 @@
     "herec" : {
       "id" : 1218,
       "krstneMeno" : "Jenette",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Goldstein"
     }
   }, {
@@ -2518,7 +2579,7 @@
     "herec" : {
       "id" : 2335,
       "krstneMeno" : "Lew",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Palter"
     }
   }, {
@@ -2527,7 +2588,7 @@
     "herec" : {
       "id" : 692,
       "krstneMeno" : "Gregory",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Cooke"
     }
   }, {
@@ -2536,7 +2597,7 @@
     "herec" : {
       "id" : 416,
       "krstneMeno" : "Eric",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Braeden"
     }
   }, {
@@ -2545,7 +2606,7 @@
     "herec" : {
       "id" : 213,
       "krstneMeno" : "Rosalind",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Ayres"
     }
   }, {
@@ -2554,7 +2615,7 @@
     "herec" : {
       "id" : 1785,
       "krstneMeno" : "Derek",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Lea"
     }
   }, {
@@ -2563,7 +2624,7 @@
     "herec" : {
       "id" : 105,
       "krstneMeno" : "Lewis",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Abernathy"
     }
   }, {
@@ -2572,7 +2633,7 @@
     "herec" : {
       "id" : 147,
       "krstneMeno" : "Suzy",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Amis"
     }
   }, {
@@ -2581,7 +2642,7 @@
     "herec" : {
       "id" : 959,
       "krstneMeno" : "Martin",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "East"
     }
   }, {
@@ -2590,7 +2651,7 @@
     "herec" : {
       "id" : 429,
       "krstneMeno" : "Fannie",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Brett"
     }
   }, {
@@ -2599,7 +2660,7 @@
     "herec" : {
       "id" : 607,
       "krstneMeno" : "Charlotte",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Chatton"
     }
   }, {
@@ -2608,7 +2669,7 @@
     "herec" : {
       "id" : 3024,
       "krstneMeno" : "Vern",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Urich"
     }
   }, {
@@ -2617,7 +2678,7 @@
     "herec" : {
       "id" : 900,
       "krstneMeno" : "Ron",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Donachie"
     }
   }, {
@@ -2626,7 +2687,7 @@
     "herec" : {
       "id" : 277,
       "krstneMeno" : "Kathy",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Bates"
     }
   }, {
@@ -2635,7 +2696,7 @@
     "herec" : {
       "id" : 1694,
       "krstneMeno" : "Rebecca",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Klingler"
     }
   }, {
@@ -2644,7 +2705,7 @@
     "herec" : {
       "id" : 2164,
       "krstneMeno" : "Diana",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Morgan"
     }
   }, {
@@ -2653,7 +2714,7 @@
     "herec" : {
       "id" : 2300,
       "krstneMeno" : "Bjorn",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Olsen"
     }
   }, {
@@ -2662,7 +2723,7 @@
     "herec" : {
       "id" : 1461,
       "krstneMeno" : "Erik",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Holland"
     }
   }, {
@@ -2671,7 +2732,7 @@
     "herec" : {
       "id" : 1016,
       "krstneMeno" : "Anders",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Falk"
     }
   }, {
@@ -2680,7 +2741,7 @@
     "herec" : {
       "id" : 2885,
       "krstneMeno" : "Gloria",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Stuart"
     }
   }, {
@@ -2689,7 +2750,7 @@
     "herec" : {
       "id" : 853,
       "krstneMeno" : "Barry",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Dennen"
     }
   }, {
@@ -2698,7 +2759,7 @@
     "herec" : {
       "id" : 1749,
       "krstneMeno" : "Martin",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Laing"
     }
   }, {
@@ -2707,7 +2768,7 @@
     "herec" : {
       "id" : 934,
       "krstneMeno" : "Shay",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Duffin"
     }
   }, {
@@ -2716,7 +2777,7 @@
     "herec" : {
       "id" : 437,
       "krstneMeno" : "Paul",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Brightwell"
     }
   }, {
@@ -2725,7 +2786,7 @@
     "herec" : {
       "id" : 1239,
       "krstneMeno" : "Richard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Graham"
     }
   }, {
@@ -2734,7 +2795,7 @@
     "herec" : {
       "id" : 1061,
       "krstneMeno" : "Frances",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Fisher"
     }
   }, {
@@ -2743,7 +2804,7 @@
     "herec" : {
       "id" : 682,
       "krstneMeno" : "Brendan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Connolly"
     }
   }, {
@@ -2752,7 +2813,7 @@
     "herec" : {
       "id" : 1561,
       "krstneMeno" : "Martin",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Jarvis"
     }
   }, {
@@ -2761,7 +2822,7 @@
     "herec" : {
       "id" : 115,
       "krstneMeno" : "Seth",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Adkins"
     }
   }, {
@@ -2770,7 +2831,7 @@
     "herec" : {
       "id" : 1503,
       "krstneMeno" : "Martin",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hub"
     }
   }, {
@@ -2779,7 +2840,7 @@
     "herec" : {
       "id" : 3119,
       "krstneMeno" : "David",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Warner"
     }
   }, {
@@ -2788,7 +2849,7 @@
     "herec" : {
       "id" : 507,
       "krstneMeno" : "Chris",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Byrne"
     }
   }, {
@@ -2797,7 +2858,7 @@
     "herec" : {
       "id" : 2867,
       "krstneMeno" : "Gaelic",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Storm"
     }
   }, {
@@ -2806,7 +2867,7 @@
     "herec" : {
       "id" : 1101,
       "krstneMeno" : "Richard",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Fox"
     }
   }, {
@@ -2815,7 +2876,7 @@
     "herec" : {
       "id" : 2092,
       "krstneMeno" : "Nick",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Meaney"
     }
   }, {
@@ -2824,7 +2885,7 @@
     "herec" : {
       "id" : 2320,
       "krstneMeno" : "Kevin",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Owers"
     }
   }, {
@@ -2833,7 +2894,7 @@
     "herec" : {
       "id" : 536,
       "krstneMeno" : "Mark",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Capri"
     }
   }, {
@@ -2842,7 +2903,7 @@
     "herec" : {
       "id" : 2327,
       "krstneMeno" : "Oliver",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Page"
     }
   }, {
@@ -2851,7 +2912,7 @@
     "herec" : {
       "id" : 2389,
       "krstneMeno" : "Dan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Pettersson"
     }
   }, {
@@ -2860,7 +2921,7 @@
     "herec" : {
       "id" : 1104,
       "krstneMeno" : "Romeo",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Francis"
     }
   }, {
@@ -2869,7 +2930,7 @@
     "herec" : {
       "id" : 1969,
       "krstneMeno" : "Mandana",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Marino"
     }
   }, {
@@ -2878,7 +2939,7 @@
     "herec" : {
       "id" : 1148,
       "krstneMeno" : "Victor",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Garber"
     }
   }, {
@@ -2887,7 +2948,7 @@
     "herec" : {
       "id" : 1156,
       "krstneMeno" : "James",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Garrett"
     }
   }, {
@@ -2896,7 +2957,7 @@
     "herec" : {
       "id" : 263,
       "krstneMeno" : "Jason",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Barry"
     }
   }, {
@@ -2905,7 +2966,7 @@
     "herec" : {
       "id" : 1135,
       "krstneMeno" : "Amy",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Gaipa"
     }
   }, {
@@ -2914,7 +2975,7 @@
     "herec" : {
       "id" : 1007,
       "krstneMeno" : "Jonathan",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Evans-Jones"
     }
   }, {
@@ -2923,7 +2984,7 @@
     "herec" : {
       "id" : 2283,
       "krstneMeno" : "Tricia",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "O'Neil"
     }
   }, {
@@ -5510,7 +5571,7 @@
   "reziser" : [ {
     "id" : 18,
     "krstneMeno" : "George",
-    "stredneMeno" : null,
+    "stredneMeno" : "",
     "priezvisko" : "Cukor"
   } ],
   "postava" : [ {
@@ -5519,8 +5580,8 @@
     "herec" : {
       "id" : 1242,
       "krstneMeno" : "Cary",
-      "stredneMeno" : null,
-      "priezvisko" : "Grant"
+      "stredneMeno" : "",
+      "priezvisko" : "Grantik"
     }
   }, {
     "postava" : "Macaulay Connor",
@@ -5528,7 +5589,7 @@
     "herec" : {
       "id" : 2854,
       "krstneMeno" : "James",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Stewart"
     }
   }, {
@@ -5537,7 +5598,7 @@
     "herec" : {
       "id" : 1404,
       "krstneMeno" : "Katharine",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hepburn"
     }
   }, {
@@ -5546,7 +5607,7 @@
     "herec" : {
       "id" : 3153,
       "krstneMeno" : "Virginia",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Weidler"
     }
   }, {
@@ -5555,7 +5616,7 @@
     "herec" : {
       "id" : 2338,
       "krstneMeno" : "Lionel",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Pape"
     }
   }, {
@@ -5564,7 +5625,7 @@
     "herec" : {
       "id" : 1520,
       "krstneMeno" : "Ruth",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Hussey"
     }
   }, {
@@ -5573,7 +5634,7 @@
     "herec" : {
       "id" : 1493,
       "krstneMeno" : "John",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Howard"
     }
   }, {
@@ -5582,7 +5643,7 @@
     "herec" : {
       "id" : 2222,
       "krstneMeno" : "Mary",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Nash"
     }
   }, {
@@ -5591,7 +5652,7 @@
     "herec" : {
       "id" : 1319,
       "krstneMeno" : "John",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Halliday"
     }
   }, {
@@ -5600,7 +5661,7 @@
     "herec" : {
       "id" : 779,
       "krstneMeno" : "Henry",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Daniell"
     }
   }, {
@@ -5609,7 +5670,7 @@
     "herec" : {
       "id" : 1006,
       "krstneMeno" : "Rex",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Evans"
     }
   }, {
@@ -5618,13 +5679,13 @@
     "herec" : {
       "id" : 3302,
       "krstneMeno" : "Roland",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Young"
     }
   } ],
   "poradieVRebricku" : {
-    "AFI 2007" : 44,
-    "AFI 1998" : 51
+    "AFI 1998" : 51,
+    "AFI 2007" : 44
   }
 }, {
   "id" : 103,
@@ -5635,7 +5696,7 @@
   "reziser" : [ {
     "id" : 29,
     "krstneMeno" : "John",
-    "stredneMeno" : null,
+    "stredneMeno" : "",
     "priezvisko" : "Frankenheimer"
   } ],
   "postava" : [ {
@@ -5644,16 +5705,16 @@
     "herec" : {
       "id" : 1805,
       "krstneMeno" : "Janet",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Leigh"
     }
   }, {
-    "postava" : "Major Bennett Marco",
+    "postava" : "Major Bennett Marcon",
     "dolezitost" : "hlavná postava",
     "herec" : {
       "id" : 2778,
       "krstneMeno" : "Frank",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Sinatra"
     }
   }, {
@@ -5662,7 +5723,7 @@
     "herec" : {
       "id" : 1363,
       "krstneMeno" : "Laurence",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Harvey"
     }
   }, {
@@ -5671,7 +5732,7 @@
     "herec" : {
       "id" : 2766,
       "krstneMeno" : "Henry",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Silva"
     }
   }, {
@@ -5680,7 +5741,7 @@
     "herec" : {
       "id" : 1396,
       "krstneMeno" : "Douglas",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Henderson"
     }
   }, {
@@ -5689,7 +5750,7 @@
     "herec" : {
       "id" : 966,
       "krstneMeno" : "James",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Edwards"
     }
   }, {
@@ -5698,7 +5759,7 @@
     "herec" : {
       "id" : 874,
       "krstneMeno" : "Khigh",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Dhiegh"
     }
   }, {
@@ -5707,7 +5768,7 @@
     "herec" : {
       "id" : 2830,
       "krstneMeno" : "Madame",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Spivy"
     }
   }, {
@@ -5716,7 +5777,7 @@
     "herec" : {
       "id" : 713,
       "krstneMeno" : "Lloyd",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Corrigan"
     }
   }, {
@@ -5725,7 +5786,7 @@
     "herec" : {
       "id" : 2346,
       "krstneMeno" : "Leslie",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Parrish"
     }
   }, {
@@ -5734,7 +5795,7 @@
     "herec" : {
       "id" : 1768,
       "krstneMeno" : "Angela",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Lansbury"
     }
   }, {
@@ -5743,7 +5804,7 @@
     "herec" : {
       "id" : 1651,
       "krstneMeno" : "Barry",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Kelley"
     }
   }, {
@@ -5752,7 +5813,7 @@
     "herec" : {
       "id" : 1257,
       "krstneMeno" : "James",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Gregory"
     }
   }, {
@@ -5761,7 +5822,7 @@
     "herec" : {
       "id" : 2055,
       "krstneMeno" : "John",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "McGiver"
     }
   }, {
@@ -5770,7 +5831,7 @@
     "herec" : {
       "id" : 2361,
       "krstneMeno" : "Albert",
-      "stredneMeno" : null,
+      "stredneMeno" : "",
       "priezvisko" : "Paulsen"
     }
   } ],
